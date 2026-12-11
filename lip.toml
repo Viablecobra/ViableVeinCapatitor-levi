@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Viablecobra/ViableVeinCapatitor-levi"
+version = "1.2.0"
+
+[info]
+name = "ViableVeinCapatitor"
+description = "Vein Miner and Tree Capatitor for Minecraft Bedrock Edition Android By Your Beloved VCX 😘"
+tags = ["utility", "QoL", "bruh"]
+logo = "https://raw.githubusercontent.com/Viablecobra/ViableVeinCapatitor-levi/refs/heads/master/assets/ViableVeinCapatitor.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/ViableVeinCapatitor.mcmod"]
